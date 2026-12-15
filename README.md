@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ayoub 👋
 
-<!--
-**Ayelak/Ayelak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Data Scientist / Data Analyst** · MSc Statistics & Data Science @ KU Leuven · Brussels, Belgium
 
-Here are some ideas to get you started:
+I turn raw data into clear, actionable insights by combining a solid statistical foundation with business-intelligence tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 About me
+- 🎓 MSc Statistics and Data Science (KU Leuven, 2027), background in Bioscience Engineering
+- 💼 Data Consultant intern at **PwC** (summer 2026): Power BI dashboards, Python & VBA reporting automation
+- 🌱 Currently building my portfolio with hands-on data projects
+- 🗣️ French · Dutch · English · Berbers · Arabic (learning)
+
+## 🛠️ Tools & skills
+**Languages:** Python · R · SAS · SQL (learning)
+**Data:** pandas · NumPy · scikit-learn · matplotlib / seaborn
+**BI & reporting:** Power BI · Excel
+**Other:** Git & GitHub · Jupyter · VS Code
+
+## 📂 Projects
+_Coming soon: data cleaning, exploratory analysis, dashboards and machine learning projects._
+
+## 📫 Contact
+[LinkedIn](https://linkedin.com/in/ayoub-el-yaakoubi)
