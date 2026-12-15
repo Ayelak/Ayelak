@@ -6,7 +6,7 @@ I turn raw data into clear, actionable insights by combining a solid statistical
 
 ## 🔭 About me
 - 🎓 MSc Statistics and Data Science (KU Leuven, 2027), background in Bioscience Engineering
-- 💼 Data Consultant intern at **PwC** (summer 2026): Power BI dashboards, Python & VBA reporting automation
+- 💼 Data Consultant intern at **PwC** (summer 2026): Power BI dashboards, Python & Power Automate automation
 - 🌱 Currently building my portfolio with hands-on data projects
 - 🗣️ French · Dutch · English · Berbers · Arabic (learning)
 
